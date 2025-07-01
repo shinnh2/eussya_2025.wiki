@@ -71,9 +71,9 @@ console.log("i dont know")
 ```
 # ✏ truthy, falsy
 truthy와 falsy는 조건문에서 true처럼 평가될지, false처럼 평가될지를 의미합니다.
-다음값 들은 모두 falsy 입니다.
+## falsy값.<br>
 false,0,-0,0n,"",null,undefind
 
-truthy값은 아래와 같습니다.
+## truthy값<br>
 빈문자열이 아닌것 (ex:"hi"),0이아닌 숫자,{},[],function()
 
